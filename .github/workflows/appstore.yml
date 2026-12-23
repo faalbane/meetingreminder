@@ -1,0 +1,16 @@
+name: App Store version
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  sandbox:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: AppStore/check.sh

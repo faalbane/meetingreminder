@@ -1,0 +1,514 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03C88E4FCBC6816937681E51 /* MeetingLens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D9964C21F47C39694A5D9A9 /* MeetingLens.swift */; };
+		04CC6135A17602A2EBB40F01 /* Countdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93EC0D9BF6C8BA76AA5DA1F8 /* Countdown.swift */; };
+		086AEBE5813216838072C98D /* AgendaCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2784D1175AE2F3661530F24D /* AgendaCard.swift */; };
+		08AA270D235F7F9A80620445 /* MenuBarLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0903D9FE07E5F3205BB2C96 /* MenuBarLabel.swift */; };
+		0920D8B8A23D204AAF659E6C /* WakeTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D25BDEC8A7E01AB4571D6D8 /* WakeTimer.swift */; };
+		0963B2DCCD53201EEADEB6C0 /* WelcomeSteps.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1F075EA319D010670FB14E2 /* WelcomeSteps.swift */; };
+		0B84C5C147F0EA3953121C46 /* Screenshots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B50FA1A3A49BC166003C324 /* Screenshots.swift */; };
+		182B495DF3EBC28DCC7D99AF /* CalendarProblem.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC2C3E936CAC3A368C558437 /* CalendarProblem.swift */; };
+		1D2F011B5BEB211827B39D95 /* Demo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 696DE84B8860941B460AC7CC /* Demo.swift */; };
+		2B3B93B19844E212E44ED99B /* Agenda.swift in Sources */ = {isa = PBXBuildFile; fileRef = 341EC0907D786308EC614BC8 /* Agenda.swift */; };
+		376AD66AD6E85EF74D7F8109 /* MeetingLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47B85560F62FAAB43E2E6432 /* MeetingLink.swift */; };
+		38464249D3C506AD9D99F0AB /* WrappedLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC696A89C28239F3B15FB892 /* WrappedLink.swift */; };
+		3AD23D39AE7A0930D1A2BA43 /* Menus.swift in Sources */ = {isa = PBXBuildFile; fileRef = B023518BD6CAD5DB6B80AF62 /* Menus.swift */; };
+		3CE452801EF9006CFA48780F /* FloatingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98EDC5EA74088F446B4A7194 /* FloatingView.swift */; };
+		4EDF8AAFC04DE479FF12CCCB /* CalendarSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05AF640B38019CEDB2A4FD6B /* CalendarSource.swift */; };
+		508E7BC465533FA344E6230A /* AppSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C21D49AC297044FB51799CE /* AppSupport.swift */; };
+		5AC2977ECB5F4F1EBB986B28 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1BBB79B73C6662A606FFEC4 /* AppDelegate.swift */; };
+		5F7A55B18568EDF86CDDA863 /* ClockDial.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4420AA4AC58BCF54B3F2D48 /* ClockDial.swift */; };
+		64797DE352392CF43C677C0E /* MemoryDefaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E95D00039F6677CF9EDAC76 /* MemoryDefaults.swift */; };
+		65F7B52ABF1B9E70F77EF3DB /* TimeColumn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181C0CD002B75C23697F72FA /* TimeColumn.swift */; };
+		68B44838F64AFF12DA3650AF /* AlertHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250626BA3861C1EF089F32D1 /* AlertHistory.swift */; };
+		6B264AE2EAA2A232CA013691 /* OpenAtLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20DD20E2212EE2E513E9D8B /* OpenAtLogin.swift */; };
+		6B676C5A5DC65068460809CC /* EventKitCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = F99287500A935354646AA90F /* EventKitCalendar.swift */; };
+		6F33365CFB08F026F75E1106 /* PillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0883050FF19810D331A13A2 /* PillView.swift */; };
+		79090D08D592C0B3B621C59D /* ScreenLock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 757B777546B5E81E9C3B7BAC /* ScreenLock.swift */; };
+		7F1D5027C6D7DC6307114A1B /* MeetingMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EDB56809560EE2BC30D03CF /* MeetingMonitor.swift */; };
+		7F7EB034CB81A827C802632B /* Microphone.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2B4730F06C34E99816A91B0 /* Microphone.swift */; };
+		89ACB066F343C411F425B63E /* PillStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDAD92555CA2461019E7725B /* PillStyle.swift */; };
+		89C8E39727B9C0A8011CD8E0 /* Sparks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E69EC7A983A37C78D4AF52 /* Sparks.swift */; };
+		94EB007918F59A00A3130055 /* Bell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B230CAC393A03254DF232CE /* Bell.swift */; };
+		98E8A2BD2E4331E08C6666B0 /* WebAddresses.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD104A7D79E53EFF69CFFE04 /* WebAddresses.swift */; };
+		9B488114ECB7D9BF134BECAF /* Shots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 193AEEE3DC2533C8DD05A6E6 /* Shots.swift */; };
+		9C34A3CCD0C338F022C20404 /* Focus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 189E54B0B31FC9180895E374 /* Focus.swift */; };
+		AE87D7C7F84E845AB992C4C9 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAC1B8B45A393BE715093AF2 /* SettingsView.swift */; };
+		AFC85A829EBBC8C81AE9638F /* MenuBarItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E551276A75454DA90871A98 /* MenuBarItem.swift */; };
+		B140D5368ED3642D7DC8BC3C /* FloatingPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A160011D28F35FE03E20FE0C /* FloatingPanel.swift */; };
+		B652BACA4C4945CD58AE783F /* PillController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCFD060B44C0134572437C3F /* PillController.swift */; };
+		C2946353990F099B91C7127E /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = A830B4B74BDB44B59BCADFC7 /* Preferences.swift */; };
+		CDAA5AEAABCFF028605E0554 /* Glass.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAAA3C42DB7498558FD25E56 /* Glass.swift */; };
+		D5FFD5E2FA756E0B52A4EDAF /* NextUpViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68D127F323CE5E10505F36F4 /* NextUpViews.swift */; };
+		D750CD37F8563F3B26295C1A /* AlertPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 070BF088C818A1E25C9EBD2E /* AlertPlan.swift */; };
+		DC971AF124D694757C37F2E9 /* Windows.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841D2580BE7D0A441B3E3AA8 /* Windows.swift */; };
+		E090DDBAC99960D1D75D60D0 /* MeetingMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF6F59F2D044DEE3F00B9FE9 /* MeetingMenu.swift */; };
+		E6DFD231F3F60638C8D360D4 /* Meeting.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFABE6FA12F3CE6686B5AFC1 /* Meeting.swift */; };
+		EA4F5453DD68E9D9C30BB39B /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = E368595D7F199EAF31A03B11 /* main.swift */; };
+		F646E0D5B34240A8FD2A4646 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 84FF20292378A410CB191215 /* AppIcon.icns */; };
+		F92B6FB27BE58159422291D2 /* Shake.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A4303AACD27F8FDE5FE43C2 /* Shake.swift */; };
+		FACD09FE728BF533FCAE230C /* MeetingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4136683C194AAD6CA4A245B6 /* MeetingService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		05AF640B38019CEDB2A4FD6B /* CalendarSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarSource.swift; sourceTree = "<group>"; };
+		070BF088C818A1E25C9EBD2E /* AlertPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertPlan.swift; sourceTree = "<group>"; };
+		0B50FA1A3A49BC166003C324 /* Screenshots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screenshots.swift; sourceTree = "<group>"; };
+		0D9964C21F47C39694A5D9A9 /* MeetingLens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingLens.swift; sourceTree = "<group>"; };
+		0E551276A75454DA90871A98 /* MenuBarItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarItem.swift; sourceTree = "<group>"; };
+		181C0CD002B75C23697F72FA /* TimeColumn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeColumn.swift; sourceTree = "<group>"; };
+		189E54B0B31FC9180895E374 /* Focus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Focus.swift; sourceTree = "<group>"; };
+		193AEEE3DC2533C8DD05A6E6 /* Shots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shots.swift; sourceTree = "<group>"; };
+		1A4303AACD27F8FDE5FE43C2 /* Shake.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shake.swift; sourceTree = "<group>"; };
+		1C21D49AC297044FB51799CE /* AppSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSupport.swift; sourceTree = "<group>"; };
+		1F9E7C7A870A4DE7A49E7D12 /* MeetingReminder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MeetingReminder.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		250626BA3861C1EF089F32D1 /* AlertHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertHistory.swift; sourceTree = "<group>"; };
+		2784D1175AE2F3661530F24D /* AgendaCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgendaCard.swift; sourceTree = "<group>"; };
+		341EC0907D786308EC614BC8 /* Agenda.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Agenda.swift; sourceTree = "<group>"; };
+		4136683C194AAD6CA4A245B6 /* MeetingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingService.swift; sourceTree = "<group>"; };
+		47B85560F62FAAB43E2E6432 /* MeetingLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingLink.swift; sourceTree = "<group>"; };
+		53E69EC7A983A37C78D4AF52 /* Sparks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sparks.swift; sourceTree = "<group>"; };
+		68D127F323CE5E10505F36F4 /* NextUpViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextUpViews.swift; sourceTree = "<group>"; };
+		696DE84B8860941B460AC7CC /* Demo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Demo.swift; sourceTree = "<group>"; };
+		757B777546B5E81E9C3B7BAC /* ScreenLock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenLock.swift; sourceTree = "<group>"; };
+		7B230CAC393A03254DF232CE /* Bell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bell.swift; sourceTree = "<group>"; };
+		841D2580BE7D0A441B3E3AA8 /* Windows.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Windows.swift; sourceTree = "<group>"; };
+		84FF20292378A410CB191215 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		8EDB56809560EE2BC30D03CF /* MeetingMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingMonitor.swift; sourceTree = "<group>"; };
+		93EC0D9BF6C8BA76AA5DA1F8 /* Countdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Countdown.swift; sourceTree = "<group>"; };
+		98EDC5EA74088F446B4A7194 /* FloatingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingView.swift; sourceTree = "<group>"; };
+		9D25BDEC8A7E01AB4571D6D8 /* WakeTimer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeTimer.swift; sourceTree = "<group>"; };
+		9E95D00039F6677CF9EDAC76 /* MemoryDefaults.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryDefaults.swift; sourceTree = "<group>"; };
+		A160011D28F35FE03E20FE0C /* FloatingPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingPanel.swift; sourceTree = "<group>"; };
+		A1F075EA319D010670FB14E2 /* WelcomeSteps.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeSteps.swift; sourceTree = "<group>"; };
+		A830B4B74BDB44B59BCADFC7 /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
+		B023518BD6CAD5DB6B80AF62 /* Menus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Menus.swift; sourceTree = "<group>"; };
+		B0883050FF19810D331A13A2 /* PillView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PillView.swift; sourceTree = "<group>"; };
+		B0903D9FE07E5F3205BB2C96 /* MenuBarLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarLabel.swift; sourceTree = "<group>"; };
+		B20DD20E2212EE2E513E9D8B /* OpenAtLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAtLogin.swift; sourceTree = "<group>"; };
+		BC696A89C28239F3B15FB892 /* WrappedLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WrappedLink.swift; sourceTree = "<group>"; };
+		BD104A7D79E53EFF69CFFE04 /* WebAddresses.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebAddresses.swift; sourceTree = "<group>"; };
+		BDAD92555CA2461019E7725B /* PillStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PillStyle.swift; sourceTree = "<group>"; };
+		CCFD060B44C0134572437C3F /* PillController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PillController.swift; sourceTree = "<group>"; };
+		DC2C3E936CAC3A368C558437 /* CalendarProblem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarProblem.swift; sourceTree = "<group>"; };
+		DFABE6FA12F3CE6686B5AFC1 /* Meeting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Meeting.swift; sourceTree = "<group>"; };
+		E1BBB79B73C6662A606FFEC4 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		E368595D7F199EAF31A03B11 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		E4420AA4AC58BCF54B3F2D48 /* ClockDial.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockDial.swift; sourceTree = "<group>"; };
+		EAC1B8B45A393BE715093AF2 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F2B4730F06C34E99816A91B0 /* Microphone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Microphone.swift; sourceTree = "<group>"; };
+		F99287500A935354646AA90F /* EventKitCalendar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventKitCalendar.swift; sourceTree = "<group>"; };
+		FAAA3C42DB7498558FD25E56 /* Glass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Glass.swift; sourceTree = "<group>"; };
+		FF6F59F2D044DEE3F00B9FE9 /* MeetingMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingMenu.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4777907C1FBFA5838D6311D7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1F9E7C7A870A4DE7A49E7D12 /* MeetingReminder.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9510DDE85C4FD47E2D85BA94 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				84FF20292378A410CB191215 /* AppIcon.icns */,
+			);
+			name = Resources;
+			path = ../Resources;
+			sourceTree = "<group>";
+		};
+		955846BAD1427D61C104020D = {
+			isa = PBXGroup;
+			children = (
+				A9FB042CC697B1B0CCDA31AE /* MeetingReminder */,
+				9510DDE85C4FD47E2D85BA94 /* Resources */,
+				4777907C1FBFA5838D6311D7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A9FB042CC697B1B0CCDA31AE /* MeetingReminder */ = {
+			isa = PBXGroup;
+			children = (
+				341EC0907D786308EC614BC8 /* Agenda.swift */,
+				2784D1175AE2F3661530F24D /* AgendaCard.swift */,
+				250626BA3861C1EF089F32D1 /* AlertHistory.swift */,
+				070BF088C818A1E25C9EBD2E /* AlertPlan.swift */,
+				E1BBB79B73C6662A606FFEC4 /* AppDelegate.swift */,
+				7B230CAC393A03254DF232CE /* Bell.swift */,
+				DC2C3E936CAC3A368C558437 /* CalendarProblem.swift */,
+				05AF640B38019CEDB2A4FD6B /* CalendarSource.swift */,
+				E4420AA4AC58BCF54B3F2D48 /* ClockDial.swift */,
+				93EC0D9BF6C8BA76AA5DA1F8 /* Countdown.swift */,
+				696DE84B8860941B460AC7CC /* Demo.swift */,
+				F99287500A935354646AA90F /* EventKitCalendar.swift */,
+				98EDC5EA74088F446B4A7194 /* FloatingView.swift */,
+				189E54B0B31FC9180895E374 /* Focus.swift */,
+				FAAA3C42DB7498558FD25E56 /* Glass.swift */,
+				E368595D7F199EAF31A03B11 /* main.swift */,
+				DFABE6FA12F3CE6686B5AFC1 /* Meeting.swift */,
+				0D9964C21F47C39694A5D9A9 /* MeetingLens.swift */,
+				47B85560F62FAAB43E2E6432 /* MeetingLink.swift */,
+				FF6F59F2D044DEE3F00B9FE9 /* MeetingMenu.swift */,
+				8EDB56809560EE2BC30D03CF /* MeetingMonitor.swift */,
+				4136683C194AAD6CA4A245B6 /* MeetingService.swift */,
+				0E551276A75454DA90871A98 /* MenuBarItem.swift */,
+				B0903D9FE07E5F3205BB2C96 /* MenuBarLabel.swift */,
+				F2B4730F06C34E99816A91B0 /* Microphone.swift */,
+				B20DD20E2212EE2E513E9D8B /* OpenAtLogin.swift */,
+				CCFD060B44C0134572437C3F /* PillController.swift */,
+				BDAD92555CA2461019E7725B /* PillStyle.swift */,
+				B0883050FF19810D331A13A2 /* PillView.swift */,
+				A830B4B74BDB44B59BCADFC7 /* Preferences.swift */,
+				757B777546B5E81E9C3B7BAC /* ScreenLock.swift */,
+				0B50FA1A3A49BC166003C324 /* Screenshots.swift */,
+				EAC1B8B45A393BE715093AF2 /* SettingsView.swift */,
+				1A4303AACD27F8FDE5FE43C2 /* Shake.swift */,
+				53E69EC7A983A37C78D4AF52 /* Sparks.swift */,
+				181C0CD002B75C23697F72FA /* TimeColumn.swift */,
+				9D25BDEC8A7E01AB4571D6D8 /* WakeTimer.swift */,
+				BD104A7D79E53EFF69CFFE04 /* WebAddresses.swift */,
+				A1F075EA319D010670FB14E2 /* WelcomeSteps.swift */,
+				BC696A89C28239F3B15FB892 /* WrappedLink.swift */,
+				C7D6A921E69E58A947A8A9D6 /* NextUpKit */,
+			);
+			name = MeetingReminder;
+			path = ../Sources/MeetingReminder;
+			sourceTree = "<group>";
+		};
+		C7D6A921E69E58A947A8A9D6 /* NextUpKit */ = {
+			isa = PBXGroup;
+			children = (
+				1C21D49AC297044FB51799CE /* AppSupport.swift */,
+				A160011D28F35FE03E20FE0C /* FloatingPanel.swift */,
+				9E95D00039F6677CF9EDAC76 /* MemoryDefaults.swift */,
+				B023518BD6CAD5DB6B80AF62 /* Menus.swift */,
+				68D127F323CE5E10505F36F4 /* NextUpViews.swift */,
+				193AEEE3DC2533C8DD05A6E6 /* Shots.swift */,
+				841D2580BE7D0A441B3E3AA8 /* Windows.swift */,
+			);
+			path = NextUpKit;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B3CA40CEC37D052D16261A4B /* MeetingReminder */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8644E7597C58CAFC26613C38 /* Build configuration list for PBXNativeTarget "MeetingReminder" */;
+			buildPhases = (
+				B2FDAA16BFCEC0F7849F495D /* Sources */,
+				CB123A090E60BAC4C694F1A0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MeetingReminder;
+			packageProductDependencies = (
+			);
+			productName = MeetingReminder;
+			productReference = 1F9E7C7A870A4DE7A49E7D12 /* MeetingReminder.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C8098FA936686B93C040F633 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					B3CA40CEC37D052D16261A4B = {
+						DevelopmentTeam = KG995F45CM;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A89218F8D822BFA8B539762B /* Build configuration list for PBXProject "MeetingReminder" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 955846BAD1427D61C104020D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4777907C1FBFA5838D6311D7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B3CA40CEC37D052D16261A4B /* MeetingReminder */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CB123A090E60BAC4C694F1A0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F646E0D5B34240A8FD2A4646 /* AppIcon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B2FDAA16BFCEC0F7849F495D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B3B93B19844E212E44ED99B /* Agenda.swift in Sources */,
+				086AEBE5813216838072C98D /* AgendaCard.swift in Sources */,
+				68B44838F64AFF12DA3650AF /* AlertHistory.swift in Sources */,
+				D750CD37F8563F3B26295C1A /* AlertPlan.swift in Sources */,
+				5AC2977ECB5F4F1EBB986B28 /* AppDelegate.swift in Sources */,
+				508E7BC465533FA344E6230A /* AppSupport.swift in Sources */,
+				94EB007918F59A00A3130055 /* Bell.swift in Sources */,
+				182B495DF3EBC28DCC7D99AF /* CalendarProblem.swift in Sources */,
+				4EDF8AAFC04DE479FF12CCCB /* CalendarSource.swift in Sources */,
+				5F7A55B18568EDF86CDDA863 /* ClockDial.swift in Sources */,
+				04CC6135A17602A2EBB40F01 /* Countdown.swift in Sources */,
+				1D2F011B5BEB211827B39D95 /* Demo.swift in Sources */,
+				6B676C5A5DC65068460809CC /* EventKitCalendar.swift in Sources */,
+				B140D5368ED3642D7DC8BC3C /* FloatingPanel.swift in Sources */,
+				3CE452801EF9006CFA48780F /* FloatingView.swift in Sources */,
+				9C34A3CCD0C338F022C20404 /* Focus.swift in Sources */,
+				CDAA5AEAABCFF028605E0554 /* Glass.swift in Sources */,
+				E6DFD231F3F60638C8D360D4 /* Meeting.swift in Sources */,
+				03C88E4FCBC6816937681E51 /* MeetingLens.swift in Sources */,
+				376AD66AD6E85EF74D7F8109 /* MeetingLink.swift in Sources */,
+				E090DDBAC99960D1D75D60D0 /* MeetingMenu.swift in Sources */,
+				7F1D5027C6D7DC6307114A1B /* MeetingMonitor.swift in Sources */,
+				FACD09FE728BF533FCAE230C /* MeetingService.swift in Sources */,
+				64797DE352392CF43C677C0E /* MemoryDefaults.swift in Sources */,
+				AFC85A829EBBC8C81AE9638F /* MenuBarItem.swift in Sources */,
+				08AA270D235F7F9A80620445 /* MenuBarLabel.swift in Sources */,
+				3AD23D39AE7A0930D1A2BA43 /* Menus.swift in Sources */,
+				7F7EB034CB81A827C802632B /* Microphone.swift in Sources */,
+				D5FFD5E2FA756E0B52A4EDAF /* NextUpViews.swift in Sources */,
+				6B264AE2EAA2A232CA013691 /* OpenAtLogin.swift in Sources */,
+				B652BACA4C4945CD58AE783F /* PillController.swift in Sources */,
+				89ACB066F343C411F425B63E /* PillStyle.swift in Sources */,
+				6F33365CFB08F026F75E1106 /* PillView.swift in Sources */,
+				C2946353990F099B91C7127E /* Preferences.swift in Sources */,
+				79090D08D592C0B3B621C59D /* ScreenLock.swift in Sources */,
+				0B84C5C147F0EA3953121C46 /* Screenshots.swift in Sources */,
+				AE87D7C7F84E845AB992C4C9 /* SettingsView.swift in Sources */,
+				F92B6FB27BE58159422291D2 /* Shake.swift in Sources */,
+				9B488114ECB7D9BF134BECAF /* Shots.swift in Sources */,
+				89C8E39727B9C0A8011CD8E0 /* Sparks.swift in Sources */,
+				65F7B52ABF1B9E70F77EF3DB /* TimeColumn.swift in Sources */,
+				0920D8B8A23D204AAF659E6C /* WakeTimer.swift in Sources */,
+				98E8A2BD2E4331E08C6666B0 /* WebAddresses.swift in Sources */,
+				0963B2DCCD53201EEADEB6C0 /* WelcomeSteps.swift in Sources */,
+				DC971AF124D694757C37F2E9 /* Windows.swift in Sources */,
+				38464249D3C506AD9D99F0AB /* WrappedLink.swift in Sources */,
+				EA4F5453DD68E9D9C30BB39B /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0CDD5F0063CBB4ECFCCC7F67 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = MeetingReminder.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = KG995F45CM;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = co.nextuptechnologies.meetingreminder;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) APPSTORE";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		44BB9BB838C1A9149652768F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		956B702B90D97C5EE1488AE0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = MeetingReminder.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = KG995F45CM;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = co.nextuptechnologies.meetingreminder;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) APPSTORE";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		F355D2BE6448ACA5AE292690 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8644E7597C58CAFC26613C38 /* Build configuration list for PBXNativeTarget "MeetingReminder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F355D2BE6448ACA5AE292690 /* Debug */,
+				44BB9BB838C1A9149652768F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A89218F8D822BFA8B539762B /* Build configuration list for PBXProject "MeetingReminder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				956B702B90D97C5EE1488AE0 /* Debug */,
+				0CDD5F0063CBB4ECFCCC7F67 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C8098FA936686B93C040F633 /* Project object */;
+}
