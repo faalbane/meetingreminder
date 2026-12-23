@@ -15,7 +15,7 @@ struct WelcomeSteps: View {
                     .init(symbol: "bell", title: "A bell before it starts", text: "Then one click opens the call in Zoom, Meet, Teams and others."),
                     .init(symbol: "lock", title: "Your calendar stays on this Mac", text: "Nothing about your meetings is sent anywhere."),
                 ],
-                button: "Allow calendar access",
+                button: "Continue",
                 start: { Task { await monitor.askForAccess() } },
                 extra: {}
             )

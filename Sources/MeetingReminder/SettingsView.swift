@@ -116,11 +116,13 @@ private struct MeetingLensRow: View {
         if MeetingLens.isInstalled {
             Toggle("When I join, get MeetingLens ready to take notes", isOn: $isOn)
         } else {
+            #if !APPSTORE
             HStack(spacing: 4) {
                 Text("Want notes from your calls?").foregroundStyle(Color.softText)
                 Link("See MeetingLens", destination: MeetingLens.page)
             }
             .font(.callout)
+            #endif
         }
     }
 }

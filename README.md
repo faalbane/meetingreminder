@@ -11,7 +11,7 @@ later, on Apple silicon and Intel.
 
 1. Download `MeetingReminder.dmg` from the [latest release](https://github.com/faalbane/meetingreminder/releases/latest).
 2. Open it and drag MeetingReminder into Applications.
-3. Open it and click "Allow calendar access". It lives in the menu bar and has no Dock icon.
+3. Open it and let it read your calendars. It lives in the menu bar and has no Dock icon.
 
 Or with Homebrew: `brew install --cask faalbane/nextup/meetingreminder`
 

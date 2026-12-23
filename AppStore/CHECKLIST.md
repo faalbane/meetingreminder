@@ -17,7 +17,7 @@ Everything here is ready except what only the account holder can do. Allow about
 2. Open `AppStore/MeetingReminder.xcodeproj`, choose the MeetingReminder scheme, then Product > Archive.
 3. In the Organizer: Distribute App > App Store Connect > Upload.
 4. Paste the texts from `LISTING.md` and add the pictures from `screenshots`.
-5. App Privacy: **Data Not Collected**. Privacy policy: https://nextuptechnologies.co/mac-privacy#meetingreminder
+5. App Privacy: **Data Not Collected**. Privacy policy: https://nextuptechnologies.co/app-privacy#meetingreminder
 6. Age rating: answer None everywhere. Price: Free. Encryption is already answered in Info.plist.
 7. Paste the review notes from `LISTING.md`, choose the build, and press Submit for Review.
 
@@ -25,7 +25,7 @@ Everything here is ready except what only the account holder can do. Allow about
 
 The project compiles the same source with `APPSTORE`. That
 - runs the app in the App Sandbox with only these rights: your calendars, after you allow it;
-- hides "Check for updates" and the tip jar, because the store handles both (guidelines 2.4.5 and 3.1.1).
+- hides "Check for updates", the tip jar and the links to our website's shop (guidelines 2.4.5 and 3.1.1).
 
 ## Already checked
 
@@ -37,6 +37,3 @@ The project compiles the same source with `APPSTORE`. That
 ## Watch for in review
 
 - The store has other apps with similar names. If Apple objects to **NextUp Meeting Reminder**, change only the store name.
-- "More apps by NextUp Technologies" opens a web page that sells licenses for other apps. This app has nothing to
-  unlock, so guideline 3.1.1 should not apply. If a reviewer disagrees, hide the link with
-  `#if !APPSTORE` in its three places: the menu and About (`Menus.swift`) and Settings (`NextUpViews.swift`).

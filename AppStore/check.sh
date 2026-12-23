@@ -6,9 +6,13 @@ set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 # shellcheck source=/dev/null
 source packaging/app.env
+# shellcheck source=/dev/null
+[[ ! -f AppStore/store.env ]] || source AppStore/store.env
+sw_vers -productVersion
 
-xcodebuild -quiet -project "AppStore/$APP_NAME.xcodeproj" -scheme "$APP_NAME" -configuration Release \
-  -derivedDataPath build CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= build
+build=(xcodebuild -project "AppStore/$APP_NAME.xcodeproj" -scheme "$APP_NAME" -derivedDataPath build
+  CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM=)
+"${build[@]}" -quiet -configuration Release build
 app="$PWD/build/Build/Products/Release/$APP_NAME.app"
 codesign --verify --deep --strict "$app"
 rights="$(codesign --display --entitlements - --xml "$app" 2>/dev/null)"
@@ -24,6 +28,19 @@ running() { # the app's arguments
 }
 running --demo
 echo "ok  runs with --demo"
+
+running
+echo "ok  starts for the first time"
+
+if [[ -d AppStore/Tests ]]; then
+  if ! "${build[@]}" -destination platform=macOS test > build/tests.log 2>&1; then
+    grep -E "✘|error:|recorded an issue|Crash|SIG" build/tests.log | head -60 || true
+    tail -30 build/tests.log
+    exit 1
+  fi
+  grep "Test run with" build/tests.log
+  echo "ok  passes its tests inside the sandbox"
+fi
 
 if [[ -f AppStore/container-migration.plist ]]; then
   old="$HOME/Library/Application Support/$APP_NAME"

@@ -10,7 +10,11 @@ permissions:
 
 jobs:
   sandbox:
-    runs-on: macos-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        mac: [macos-26, xcode-27] # the second one runs macOS 27
+    runs-on: ${{ matrix.mac }}
     steps:
       - uses: actions/checkout@v7
       - run: AppStore/check.sh
