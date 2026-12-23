@@ -8,9 +8,9 @@
 | Price | Free |
 | Age rating | 4+, every answer is "None" |
 | Bundle ID | co.nextuptechnologies.meetingreminder |
-| Privacy policy URL | https://nextuptechnologies.co/mac-privacy#meetingreminder |
-| Support URL | https://github.com/faalbane/meetingreminder/issues |
-| Marketing URL | https://nextuptechnologies.co/mac#meetingreminder |
+| Privacy policy URL | https://nextuptechnologies.co/app-privacy#meetingreminder |
+| Support URL | https://nextuptechnologies.co/app-support#meetingreminder |
+| Marketing URL | leave empty: the page about the Mac apps shows prices |
 | Copyright | 2026 NextUp Technologies LLC |
 | App Privacy | Data Not Collected (events are read on the Mac and never leave it) |
 | Encryption | None beyond what macOS provides (`ITSAppUsesNonExemptEncryption` is NO) |
@@ -46,4 +46,4 @@ Several apps in the store are called "Meeting Reminder", so the listing uses the
 
 **Notes for App Review**
 
-    The app asks for calendar access when you click "Allow calendar access" on the welcome screen, because it needs event times and links. To see it without real events, start it with the argument --demo. It lives in the menu bar and has no Dock icon. The app makes no network connections.
+    The app asks for calendar access when you click Continue on the welcome screen, because it needs event times and links. To see it without real events, start it with the argument --demo. It lives in the menu bar and has no Dock icon. The app makes no network connections.
